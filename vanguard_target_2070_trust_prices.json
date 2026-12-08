@@ -1,11 +1,5 @@
 [
     {
-        "asOfDate": "09/09/2026",
-        "netAssetValue": "178.31",
-        "change": null,
-        "changePercentage": null
-    },
-    {
         "asOfDate": "09/10/2026",
         "netAssetValue": "176.82",
         "change": null,
@@ -368,6 +362,12 @@
     {
         "asOfDate": "12/04/2026",
         "netAssetValue": "169.49",
+        "change": null,
+        "changePercentage": null
+    },
+    {
+        "asOfDate": "12/07/2026",
+        "netAssetValue": "168.14",
         "change": null,
         "changePercentage": null
     }
