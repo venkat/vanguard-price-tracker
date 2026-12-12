@@ -376,5 +376,11 @@
         "netAssetValue": "164.57",
         "change": null,
         "changePercentage": null
+    },
+    {
+        "asOfDate": "12/11/2026",
+        "netAssetValue": "164.89",
+        "change": null,
+        "changePercentage": null
     }
 ]
